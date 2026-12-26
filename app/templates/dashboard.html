@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block body %}
+<div class="dashboard-shell">
+  <aside class="sidebar" id="app-sidebar" aria-label="Navegação principal">
+    <div class="sidebar-top"><div class="sidebar-brand-row"><img class="brand-logo" src="{{ url_for('static', path='img/carmel-logo.png') }}" alt="Carmel Hotéis"><img class="brand-icon" src="{{ url_for('static', path='img/carmel-icon.png') }}" alt="" aria-hidden="true"><button class="sidebar-toggle sidebar-collapse" type="button" data-sidebar-toggle data-toggle-desktop aria-controls="app-sidebar" aria-expanded="true" aria-label="Recolher menu" title="Recolher menu"><span class="collapse-icon"><i data-lucide="chevrons-left" aria-hidden="true"></i></span><span class="expand-icon"><i data-lucide="chevrons-right" aria-hidden="true"></i></span><span class="close-icon"><i data-lucide="x" aria-hidden="true"></i></span></button></div><span class="sidebar-divider"></span><p>MEU BANCO DE HORAS</p></div>
+    <nav class="sidebar-navigation"><span class="nav-label">ACOMPANHAMENTO</span><a class="nav-link is-active" href="#overview" title="Visão geral"><i data-lucide="layout-dashboard" aria-hidden="true"></i><span class="nav-text">Visão geral</span></a><a class="nav-link" href="#evolucao" title="Evolução do saldo"><i data-lucide="chart-no-axes-combined" aria-hidden="true"></i><span class="nav-text">Evolução</span></a><a class="nav-link" href="#historico" title="Histórico de movimentações"><i data-lucide="history" aria-hidden="true"></i><span class="nav-text">Movimentações</span></a></nav>
+    <div class="sidebar-bottom"><div class="sidebar-profile"><span class="sidebar-avatar">{{ person.initials }}</span><span class="sidebar-profile-text"><strong>{{ person.name }}</strong><small>{{ person.unit }}</small></span></div><span class="sidebar-demo"><span class="demo-dot"></span> AMBIENTE DEMONSTRATIVO</span></div>
+  </aside>
+  <button class="sidebar-backdrop" type="button" data-sidebar-dismiss aria-label="Fechar menu"></button>
+  <div class="workspace">
+    <header class="topbar">
+      <div class="topbar-left"><button class="sidebar-toggle mobile-menu-toggle" type="button" data-sidebar-toggle aria-controls="app-sidebar" aria-expanded="false" aria-label="Abrir menu" title="Abrir menu"><i data-lucide="menu" aria-hidden="true"></i></button><div class="mobile-logo"><img src="{{ url_for('static', path='img/carmel-logo.png') }}" alt="Carmel Hotéis"></div></div>
+      <div class="topbar-right"><span class="demo-tag"><span class="demo-dot"></span> DEMONSTRAÇÃO</span><button class="theme-toggle" type="button" data-theme-toggle aria-label="Ativar modo escuro" title="Alternar tema"><span class="theme-icon-light"><i data-lucide="moon" aria-hidden="true"></i></span><span class="theme-icon-dark"><i data-lucide="sun" aria-hidden="true"></i></span></button><div class="topbar-line"></div><div class="avatar" aria-hidden="true">{{ person.initials }}</div><div class="topbar-user"><strong>{{ person.name }}</strong><span>{{ person.unit }}</span></div><form method="post" action="/sair"><button type="submit" class="logout-button" title="Trocar perfil" aria-label="Trocar perfil"><i data-lucide="log-out" aria-hidden="true"></i></button></form></div>
+    </header>
+    <main class="dashboard-main" id="overview">
+      <div class="page-heading"><div><span class="eyebrow"><span class="eyebrow-line"></span> SUA JORNADA EM PERSPECTIVA</span><h1>Olá, {{ person.name.split(' ')[0] }}<span class="heading-period">.</span></h1><p>Acompanhe seu banco de horas com tranquilidade e clareza.</p></div><div class="heading-unit"><span>UNIDADE</span><strong>{{ person.unit }}</strong><small>{{ person.role }}</small></div></div>
+      <div id="dashboard-content">{% include 'partials/dashboard_content.html' %}</div>
+      <footer class="dashboard-footer"><span>Carmel Hotéis <span class="footer-separator">·</span> Meu Banco de Horas</span><span>Um cuidado a mais com a sua jornada.</span></footer>
+    </main>
+  </div>
+</div>
+{% endblock %}

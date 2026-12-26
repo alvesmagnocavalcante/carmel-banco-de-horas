@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block title %}Acesso · Carmel Meu Banco de Horas{% endblock %}
+{% block body %}
+<main class="login-shell">
+  <section class="login-story" aria-label="Apresentação">
+    <div class="login-story-overlay"></div>
+    <div class="login-story-inner">
+      <img class="brand-logo brand-logo-light" src="{{ url_for('static', path='img/carmel-logo.png') }}" alt="Carmel Hotéis">
+      <div class="story-copy">
+        <span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Um novo olhar para sua jornada</span>
+        <h1>Seu tempo,<br><em>com clareza.</em></h1>
+        <p>Uma forma simples e transparente de acompanhar cada hora da sua jornada.</p>
+      </div>
+      <p class="story-footer">CARMEL HOTÉIS <span></span> CUIDAR DE QUEM CUIDA</p>
+    </div>
+  </section>
+  <section class="login-form-side">
+    <button class="theme-toggle login-theme-toggle" type="button" data-theme-toggle aria-label="Ativar modo escuro" title="Alternar tema"><span class="theme-icon-light"><i data-lucide="moon" aria-hidden="true"></i></span><span class="theme-icon-dark"><i data-lucide="sun" aria-hidden="true"></i></span></button>
+    <div class="login-mobile-brand"><img src="{{ url_for('static', path='img/carmel-logo.png') }}" alt="Carmel Hotéis"></div>
+    <div class="login-form-wrap">
+      <div class="demo-kicker"><span class="demo-dot"></span> AMBIENTE DEMONSTRATIVO</div>
+      <h2>Bem-vindo ao<br><em>Meu Banco de Horas.</em></h2>
+      <p class="login-intro">Entre para acompanhar seu saldo e as movimentações da sua jornada.</p>
+      <form method="post" action="/entrar" class="login-form">
+        {% if error %}<div class="login-error" role="alert"><i data-lucide="circle-alert" aria-hidden="true"></i>{{ error }}</div>{% endif %}
+        <label class="field-label" for="username">USUÁRIO</label>
+        <div class="login-input-wrap"><i data-lucide="user-round" aria-hidden="true"></i><input id="username" name="username" type="text" autocomplete="username" placeholder="Seu usuário" value="{{ username|default('') }}" required></div>
+        <label class="field-label password-label" for="password">SENHA</label>
+        <div class="login-input-wrap"><i data-lucide="lock-keyhole" aria-hidden="true"></i><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Sua senha" required><button class="password-toggle" type="button" data-password-toggle aria-label="Mostrar senha" title="Mostrar senha"><i data-lucide="eye" aria-hidden="true"></i></button></div>
+        <button class="primary-button" type="submit">Entrar no meu painel <i data-lucide="arrow-up-right" aria-hidden="true"></i></button>
+      </form>
+      <div class="demo-access"><div class="demo-access-head"><span>ACESSOS PARA APRESENTAÇÃO</span><small>Selecione um perfil para preencher os dados fictícios.</small></div><div class="demo-profiles">{% for profile in profiles %}<button type="button" class="demo-profile" data-demo-username="{{ profile.username }}" data-demo-password="{{ demo_password }}" aria-label="Preencher acesso de {{ profile.name }}"><span class="demo-profile-avatar">{{ profile.initials }}</span><span><strong>{{ profile.name }}</strong><small>{{ profile.unit }}</small></span></button>{% endfor %}</div></div>
+      <div class="login-note"><i data-lucide="shield-check" aria-hidden="true"></i><span>Use apenas os acessos de demonstração. Nenhuma credencial real é necessária.</span></div>
+    </div>
+    <div class="login-bottom"><span>© Carmel Hotéis</span><span>Um espaço feito para você.</span></div>
+  </section>
+</main>
+{% endblock %}

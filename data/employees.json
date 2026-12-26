@@ -1,0 +1,63 @@
+{
+  "employees": [
+    {
+      "id": "ana", "username": "ana.beatriz", "name": "Ana Beatriz", "initials": "AB", "role": "Recepcionista", "unit": "Carmel Cumbuco",
+      "movements": [
+        {"day_offset": -158, "minutes": 135, "reason": "Extensão de jornada", "category": "Crédito"},
+        {"day_offset": -144, "minutes": -60, "reason": "Saída antecipada", "category": "Débito"},
+        {"day_offset": -122, "minutes": 90, "reason": "Cobertura de turno", "category": "Crédito"},
+        {"day_offset": -108, "minutes": 75, "reason": "Extensão de jornada", "category": "Crédito"},
+        {"day_offset": -91, "minutes": -45, "reason": "Ajuste de jornada", "category": "Débito"},
+        {"day_offset": -74, "minutes": 120, "reason": "Cobertura de turno", "category": "Crédito"},
+        {"day_offset": -58, "minutes": -90, "reason": "Compensação de horas", "category": "Débito"},
+        {"day_offset": -41, "minutes": 80, "reason": "Extensão de jornada", "category": "Crédito"},
+        {"day_offset": -23, "minutes": 95, "reason": "Apoio à operação", "category": "Crédito"},
+        {"day_offset": -8, "minutes": -50, "reason": "Saída antecipada", "category": "Débito"},
+        {"day_offset": -2, "minutes": 70, "reason": "Extensão de jornada", "category": "Crédito"}
+      ]
+    },
+    {
+      "id": "bruno", "username": "bruno.martins", "name": "Bruno Martins", "initials": "BM", "role": "Concierge", "unit": "Carmel Charme",
+      "movements": [
+        {"day_offset": -151, "minutes": 60, "reason": "Apoio à operação", "category": "Crédito"},
+        {"day_offset": -132, "minutes": -120, "reason": "Compensação de horas", "category": "Débito"},
+        {"day_offset": -111, "minutes": 45, "reason": "Extensão de jornada", "category": "Crédito"},
+        {"day_offset": -95, "minutes": -75, "reason": "Saída antecipada", "category": "Débito"},
+        {"day_offset": -79, "minutes": 70, "reason": "Cobertura de turno", "category": "Crédito"},
+        {"day_offset": -61, "minutes": -90, "reason": "Compensação de horas", "category": "Débito"},
+        {"day_offset": -42, "minutes": -55, "reason": "Ajuste de jornada", "category": "Débito"},
+        {"day_offset": -21, "minutes": 40, "reason": "Extensão de jornada", "category": "Crédito"},
+        {"day_offset": -5, "minutes": -65, "reason": "Saída antecipada", "category": "Débito"}
+      ]
+    },
+    {
+      "id": "clara", "username": "clara.oliveira", "name": "Clara Oliveira", "initials": "CO", "role": "Assistente de reservas", "unit": "Carmel Taíba",
+      "movements": [
+        {"day_offset": -154, "minutes": 90, "reason": "Apoio à operação", "category": "Crédito"},
+        {"day_offset": -130, "minutes": -45, "reason": "Saída antecipada", "category": "Débito"},
+        {"day_offset": -106, "minutes": 60, "reason": "Extensão de jornada", "category": "Crédito"},
+        {"day_offset": -88, "minutes": -105, "reason": "Compensação de horas", "category": "Débito"},
+        {"day_offset": -65, "minutes": 75, "reason": "Cobertura de turno", "category": "Crédito"},
+        {"day_offset": -47, "minutes": -30, "reason": "Ajuste de jornada", "category": "Débito"},
+        {"day_offset": -28, "minutes": 45, "reason": "Extensão de jornada", "category": "Crédito"},
+        {"day_offset": -7, "minutes": -90, "reason": "Compensação de horas", "category": "Débito"}
+      ]
+    },
+    {
+      "id": "diego", "username": "diego.ferreira", "name": "Diego Ferreira", "initials": "DF", "role": "Supervisor de alimentos e bebidas", "unit": "Carmel Wind",
+      "movements": [
+        {"day_offset": -160, "minutes": 180, "reason": "Evento especial", "category": "Crédito"},
+        {"day_offset": -139, "minutes": -120, "reason": "Compensação de horas", "category": "Débito"},
+        {"day_offset": -118, "minutes": 105, "reason": "Cobertura de turno", "category": "Crédito"},
+        {"day_offset": -99, "minutes": -60, "reason": "Saída antecipada", "category": "Débito"},
+        {"day_offset": -84, "minutes": 95, "reason": "Extensão de jornada", "category": "Crédito"},
+        {"day_offset": -67, "minutes": -75, "reason": "Ajuste de jornada", "category": "Débito"},
+        {"day_offset": -52, "minutes": 150, "reason": "Evento especial", "category": "Crédito"},
+        {"day_offset": -36, "minutes": -90, "reason": "Compensação de horas", "category": "Débito"},
+        {"day_offset": -20, "minutes": 65, "reason": "Apoio à operação", "category": "Crédito"},
+        {"day_offset": -11, "minutes": -40, "reason": "Saída antecipada", "category": "Débito"},
+        {"day_offset": -3, "minutes": 85, "reason": "Cobertura de turno", "category": "Crédito"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+.venv/
+.uv-cache/
+screenshots/
+tests/
+__pycache__/
+*.pyc
+.git/
+.fastapicloud/
+.fastapicloudignore
+.python-version
+README.md
